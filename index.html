@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Primary Meta Tags -->
+    <title>CS1337BOYS | Classic Counter-Strike Movement & Aim Hub</title>
+    <meta name="title" content="CS1337BOYS | Classic Counter-Strike Movement & Aim Hub">
+    <meta name="description"
+        content="Welcome connoisseurs of classic Counter-Strike! CS1337BOYS is a community for movement masters, bhop legends, and aim gods. Get our CS2 Bhop and Auto-Pistol tools.">
+    <meta name="keywords"
+        content="cs1337boys, cs2 bhop, auto pistol, cs 1.6 style, bhop macro, counter-strike community">
+    <meta name="author" content="CS1337BOYS">
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://cs1337boys.github.io/">
+    <meta property="og:title" content="CS1337BOYS | The Movement & Aim Legend Hub">
+    <meta property="og:description"
+        content="Relive the golden era of Counter-Strike. CS2 Auto-Bhop, Auto-Pistol, and more.">
+
+    <!-- Schema.org Data JSON-LD -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebSite",
+      "name": "CS1337BOYS",
+      "url": "https://cs1337boys.github.io/",
+      "potentialAction": {
+        "@type": "SearchAction",
+        "target": "https://cs1337boys.github.io/index.html?q={search_term_string}",
+        "query-input": "required name=search_term_string"
+      }
+    }
+    </script>
+
+    <link href="https://fonts.googleapis.com/css2?family=Courier+Prime:wght@400;700&family=Press+Start+2P&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body class="crt">
+    <div class="scanlines"></div>
+
+    <div class="window-container">
+        <!-- Old School Header -->
+        <header class="cs-header">
+            <div class="header-top">
+                <span class="header-title">CS1337BOYS_PORTAL v1.6</span>
+                <div class="header-controls">
+                    <span class="btn">_</span>
+                    <span class="btn">[]</span>
+                    <span class="btn btn-close">X</span>
+                </div>
+            </div>
+            <nav class="cs-nav">
+                <a href="#welcome">WELCOME</a>
+                <a href="#tools">TOOLS</a>
+                <a href="#games">GAMES</a>
+                <a href="https://steamcommunity.com/groups/CS1337BOYS">STEAM</a>
+                <a href="https://adiru3.github.io/Donate/">DONATE</a>
+            </nav>
+        </header>
+
+        <main class="cs-content">
+            <!-- Welcome Section -->
+            <section id="welcome" class="terminal-box">
+                <h1 class="glitch" data-text="WELCOME_FELLOW_CONNOISSEURS">WELCOME, FELLOW CONNOISSEURS</h1>
+                <p>Welcome, fellow connoisseurs of classic Counter-Strike! <strong>CS1337BOYS</strong> is a Steam
+                    community dedicated to the art of CS movement, bhop, and precise aim. We're bringing back the good
+                    old days for bhop legends, movement masters, and aiming masters.</p>
+                <p>Join us to share tips, tricks, and epic moments, and relive the golden era of Counter-Strike. If you
+                    live for the perfect bunny hop, flawless strafes, and pixel-perfect headshots, you've found your
+                    home!</p>
+            </section>
+
+            <!-- Tools Links -->
+            <section id="tools" class="grid-container">
+                <div class="tool-card">
+                    <h2>CS2 AUTO-BHOP</h2>
+                    <p>The most scientifically accurate movement engine for Source 2.</p>
+                    <a href="https://cs1337boys.github.io/Counter-Strike-2-Auto-Bunny-Hopping/" class="cs-button">LAUNCH
+                        PROJECT</a>
+                </div>
+                <div class="tool-card">
+                    <h2>AUTO-PISTOL</h2>
+                    <p>16ms Sub-Tick Rapid-Fire Bypass for Tec-9 and Berettas.</p>
+                    <a href="https://cs1337boys.github.io/auto-pistol/" class="cs-button">LAUNCH PROJECT</a>
+                </div>
+            </section>
+
+            <!-- Games Section -->
+            <section id="games" class="terminal-box">
+                <div class="game-selector">
+                    <button onclick="switchGame('defuse')" class="cs-button active">DEFUSE BOMB</button>
+                    <button onclick="switchGame('aim')" class="cs-button">AIM_BOTZ 2D</button>
+                </div>
+                <div class="canvas-container">
+                    <div id="game-overlay">CLICK TO START</div>
+                    <canvas id="mainCanvas" width="600" height="300"></canvas>
+                </div>
+                <div id="game-instructions" class="ins-box">
+                    DEFUSE: Cut the wires when the code matches! Don't let it explode.
+                </div>
+            </section>
+        </main>
+
+        <footer class="cs-footer">
+            <span class="footer-msg">EST. 2026 | [CS1337BOYS] @ GITHUB</span>
+            <span class="footer-stats">STATUS: ONLINE | PING: 13.37ms</span>
+        </footer>
+    </div>
+
+    <script src="game.js"></script>
+</body>
+
+</html>
